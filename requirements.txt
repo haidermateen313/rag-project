@@ -1,0 +1,32 @@
+# ==============================================================================
+# RAG Project - Python Dependencies (LangChain + Gemini Free Tier)
+# ==============================================================================
+# How to install all requirements:
+#   1. Create a virtual environment (recommended):
+#        python -m venv venv
+#   2. Activate the virtual environment:
+#        - Windows (PowerShell):  .\venv\Scripts\Activate.ps1
+#        - Windows (CMD):         venv\Scripts\activate.bat
+#        - Linux / Hostinger:     source venv/bin/activate
+#   3. Install all packages:
+#        pip install -r requirements.txt
+# ==============================================================================
+
+# Web Framework & Server (Hostinger-ready ASGI)
+fastapi>=0.115.0
+uvicorn>=0.34.0
+python-multipart>=0.0.20
+
+# LangChain + Google Gemini Free Tier
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-text-splitters>=0.3.0
+
+# PDF & Document Processing
+pypdf>=5.1.0
+
+# Environment & Configuration
+python-dotenv>=1.0.1
+pydantic>=2.10.0
+pydantic-settings>=2.7.0

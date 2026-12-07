@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAG Workspace — Document Q&amp;A &amp; Resume Screening</title>
+  <link rel="stylesheet" href="/static/css/theme.css" />
+  <link rel="stylesheet" href="/static/css/landing.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand">
+        <div class="brand-mark">R</div>
+        <span>RAG Workspace</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#workspaces">Workspaces</a>
+        <a href="#specs">System Specs</a>
+      </nav>
+
+      <div class="nav-right">
+        <div id="landing-quota-pill" class="quota-pill" aria-live="polite">
+          <span class="quota-dot"></span>
+          <span id="landing-quota-text">Checking quota...</span>
+        </div>
+        <a href="/app" class="btn btn-primary btn-nav">Open Workspace</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-band">
+      <div class="hero-inner">
+        <div class="hero-kicker">LangChain • SQLite Vector Storage • Gemini Free Tier</div>
+        <h1>Focused document Q&amp;A and candidate screening.</h1>
+        <p class="hero-lead">
+          Upload PDFs into isolated workspaces for page-cited study answers, structured technical
+          documentation search, and hybrid resume ranking.
+        </p>
+        <div class="hero-cta">
+          <a href="/app" class="btn btn-primary">Open Workspace</a>
+          <div class="hero-quick-links">
+            <a href="/app?mode=study" class="btn btn-secondary">Study Studio</a>
+            <a href="/app?mode=resume" class="btn btn-secondary">Resume Assistant</a>
+            <a href="/app?mode=knowledge" class="btn btn-secondary">Knowledge Base</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="workspaces" class="modes-band">
+      <div class="container">
+        <div class="band-header">
+          <h2>Three isolated document workspaces</h2>
+          <p>Each mode maintains its own indexed PDF collection and retrieval pipeline.</p>
+        </div>
+
+        <div class="modes-grid">
+          <article class="mode-card">
+            <div class="mode-card-body">
+              <div class="card-eyebrow">01 • Study Studio</div>
+              <h3>Page-cited study answers</h3>
+              <p>
+                Upload textbooks, lecture notes, and research papers. Ask questions and inspect the
+                exact source pages and excerpts retrieved for each answer.
+              </p>
+            </div>
+            <div class="card-meta">
+              <div class="meta-row">
+                <span>Retrieval</span>
+                <span class="meta-value">Top-K Cosine + Citations</span>
+              </div>
+              <a href="/app?mode=study" class="card-link">Open Study Studio &rarr;</a>
+            </div>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-card-body">
+              <div class="card-eyebrow">02 • Resume Assistant</div>
+              <h3>Hybrid candidate ranking</h3>
+              <p>
+                Upload candidate PDFs in bulk. Combine local semantic and boundary-accurate skill
+                matching with structured Gemini ranking and evidence summaries.
+              </p>
+            </div>
+            <div class="card-meta">
+              <div class="meta-row">
+                <span>Pipeline</span>
+                <span class="meta-value">2-Stage Hybrid Ranker</span>
+              </div>
+              <a href="/app?mode=resume" class="card-link">Open Resume Assistant &rarr;</a>
+            </div>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-card-body">
+              <div class="card-eyebrow">03 • Knowledge Base</div>
+              <h3>Verified documentation search</h3>
+              <p>
+                Index SOPs, architecture manuals, and technical guides. Query operational procedures
+                with answers strictly grounded in uploaded files.
+              </p>
+            </div>
+            <div class="card-meta">
+              <div class="meta-row">
+                <span>Storage</span>
+                <span class="meta-value">SQLite Float32 Vectors</span>
+              </div>
+              <a href="/app?mode=knowledge" class="card-link">Open Knowledge Base &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="specs" class="specs-band">
+      <div class="container">
+        <div class="specs-grid">
+          <div class="spec-item">
+            <div class="spec-num">5 / 10m</div>
+            <div class="spec-caption">Global Sliding-Window Rate Limit</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-num">SQLite BLOB</div>
+            <div class="spec-caption">Normalized Float32 Vector Store</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-num">LangChain</div>
+            <div class="spec-caption">LCEL Retrieval &amp; Prompt Chains</div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-num">FastAPI</div>
+            <div class="spec-caption">Single-Process API &amp; Static UI</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>RAG Workspace — FastAPI, LangChain, SQLite &amp; Gemini Free Tier.</span>
+      <span>Protected by 5-queries-per-10-minutes global quota enforcement.</span>
+    </div>
+  </footer>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/landing.js"></script>
+</body>
+</html>
